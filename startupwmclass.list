@@ -1,4 +1,5 @@
 matrix-duo : *matrix-duo
+table-habit : *table-habit
 xcx-recomp : *xcx-recomp
 xdelta : *xdelta
 xdelta3-cross-gui : *xdelta3-cross-gui
