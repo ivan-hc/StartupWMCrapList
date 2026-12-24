@@ -19,12 +19,10 @@ jobs:
 
       - name: Install gzip and zstd
         run: |
-          sudo apt install --no-install-recommends -y gzip zstd
+          sudo apt install --no-install-recommends -y zstd
 
       - name: Compress startupwmclass.list
-        run: |
-          gzip -9 -kf startupwmclass.list
-          zstd -f --ultra -22 startupwmclass.list
+        run: zstd -f --ultra -22 startupwmclass.list
 
       - name: 📥 Commit generated lists
         run: |
