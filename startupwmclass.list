@@ -311,6 +311,7 @@ bread : *bread
 breathoffiresnesrecomp : *breathoffiresnesrecomp
 briar : *briar
 brickstore : *dev.brickstore.BrickStore
+bridge : *bridge
 bros35 : *bros35
 browservice : *browservice
 brutespray : *brutespray
@@ -330,6 +331,7 @@ buzzcast : *buzzcast
 byedpi-gtk : *io.github.duckesteles.byedpigtk
 bytespeichertrayicon : *bytespeichertrayicon
 c-evo : *net.zdechov.app.C-evo
+c-ssh : *c-ssh
 c64kernalgenesis : *c64kernalgenesis
 cadabra2 : *cadabra2
 cadmus : *cadmus
