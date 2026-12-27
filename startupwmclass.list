@@ -1628,6 +1628,7 @@ minififa : *minififa
 minimal-podcasts-player : *io.sonlink.mpp
 minions : *minions
 miniscope-daq-qt : *miniscope-daq-qt
+miniserve-gui : *miniserve-gui
 minizinc-ide : *minizinc-ide
 minke : *minke
 miojo-recomp : *miojo-recomp
