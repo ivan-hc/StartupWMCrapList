@@ -576,6 +576,7 @@ dabri : *io.github.ashbuk.dabri
 dabstar : *io.github.tomneda.DABstar
 daisy : *daisy
 dana : *dana
+dart-sass : *dart-sass
 dartform : *dartform
 daryafter : *daryafter
 dashai : *dashai
