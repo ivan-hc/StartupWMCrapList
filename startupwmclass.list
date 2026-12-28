@@ -2456,6 +2456,7 @@ sano-sach-noi : *sano-sach-noi
 saphyr : *saphyr
 sarphat : *sarphat
 sas : *sas
+sass-migrator : *sass-migrator
 sat : *sat
 satellite : *satellite
 satisfactory : *satisfactory
@@ -2475,6 +2476,7 @@ scion : *scion
 sciqlop : *sciqlop
 scope : *scope
 scopy : *scopy
+scratch : *scratch
 scrcpy-buddy : *scrcpy-buddy
 scrcpygui : *scrcpygui
 screencloud : *net.screencloud.screencloudapp
