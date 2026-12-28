@@ -1926,6 +1926,7 @@ opentrap : *opentrap
 openvpn-gui-linux : *openvpn-gui-linux
 openvr-advanced-settings : *openvr-advanced-settings
 openxcom3d : *openxcom3d
+openxjv : *openxjv
 opolyglot : *opolyglot
 optees : *optees
 oracles-decomp : *oracles-decomp
@@ -2076,6 +2077,7 @@ pipes-rs : *pipes-rs
 pireal : *pireal
 pistisai-app : *pistisai-app
 pith : *pith
+piwright : *piwright
 pixeldrain-cli : *pixeldrain-cli
 pixelflasher : *pixelflasher
 pixelhopper : *pixelhopper
@@ -2143,6 +2145,7 @@ portal : *portal
 portemon : *portemon
 porthole : *porthole
 portkeydrop : *portkeydrop
+portview : *portview
 poseidonfb : *poseidonfb
 postman : *postman
 postman-gpui : *postman-gpui
@@ -2155,6 +2158,7 @@ powerfulmoon : *powerfulmoon
 powershell : *powershell
 pprzgcs : *pprzgcs
 ppux : *ppux
+prime : *prime
 prime-wine : *prime-wine
 prime-world-editor : *prime-world-editor
 printerclient : *printerclient
