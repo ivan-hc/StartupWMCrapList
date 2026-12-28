@@ -287,6 +287,7 @@ bloret-launcher : *bloret-launcher
 blue-nebula : *blue-nebula
 blueglow : *blueglow
 bluelink-refresh-token : *bluelink-refresh-token
+bluenostr : *bluenostr
 bluetuith : *bluetuith
 bluewake : *bluewake
 blup : *blup
@@ -311,6 +312,7 @@ bread : *bread
 breathoffiresnesrecomp : *breathoffiresnesrecomp
 briar : *briar
 brickstore : *dev.brickstore.BrickStore
+bridge : *bridge
 bros35 : *bros35
 browservice : *browservice
 brutespray : *brutespray
@@ -330,6 +332,7 @@ buzzcast : *buzzcast
 byedpi-gtk : *io.github.duckesteles.byedpigtk
 bytespeichertrayicon : *bytespeichertrayicon
 c-evo : *net.zdechov.app.C-evo
+c-ssh : *c-ssh
 c64kernalgenesis : *c64kernalgenesis
 cadabra2 : *cadabra2
 cadmus : *cadmus
@@ -573,6 +576,7 @@ dabri : *io.github.ashbuk.dabri
 dabstar : *io.github.tomneda.DABstar
 daisy : *daisy
 dana : *dana
+dart-sass : *dart-sass
 dartform : *dartform
 daryafter : *daryafter
 dashai : *dashai
@@ -618,6 +622,7 @@ delta : *delta
 demonizer : *demonizer
 demons-souls-recomp : *demons-souls-recomp
 dendro : *io.github.xyasharx.Dendro
+desk : *desk
 deskarcade : *deskarcade
 destiny : *destiny
 devclean : *devclean
@@ -1623,6 +1628,7 @@ minififa : *minififa
 minimal-podcasts-player : *io.sonlink.mpp
 minions : *minions
 miniscope-daq-qt : *miniscope-daq-qt
+miniserve-gui : *miniserve-gui
 minizinc-ide : *minizinc-ide
 minke : *minke
 miojo-recomp : *miojo-recomp
@@ -1729,6 +1735,7 @@ neosurf : *neosurf
 nerdfetch : *nerdfetch
 nereussdr : *nereussdr
 netbeans : *netbeans
+netcatty : *netcatty
 netdia : *netdia
 netflix-tv-linux : *netflix-tv-linux
 nethack-tiles-client : *nethack-tiles-client
@@ -1919,6 +1926,7 @@ opentrap : *opentrap
 openvpn-gui-linux : *openvpn-gui-linux
 openvr-advanced-settings : *openvr-advanced-settings
 openxcom3d : *openxcom3d
+openxjv : *openxjv
 opolyglot : *opolyglot
 optees : *optees
 oracles-decomp : *oracles-decomp
@@ -2069,6 +2077,7 @@ pipes-rs : *pipes-rs
 pireal : *pireal
 pistisai-app : *pistisai-app
 pith : *pith
+piwright : *piwright
 pixeldrain-cli : *pixeldrain-cli
 pixelflasher : *pixelflasher
 pixelhopper : *pixelhopper
@@ -2136,6 +2145,7 @@ portal : *portal
 portemon : *portemon
 porthole : *porthole
 portkeydrop : *portkeydrop
+portview : *portview
 poseidonfb : *poseidonfb
 postman : *postman
 postman-gpui : *postman-gpui
@@ -2148,6 +2158,7 @@ powerfulmoon : *powerfulmoon
 powershell : *powershell
 pprzgcs : *pprzgcs
 ppux : *ppux
+prime : *prime
 prime-wine : *prime-wine
 prime-world-editor : *prime-world-editor
 printerclient : *printerclient
