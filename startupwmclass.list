@@ -134,6 +134,7 @@ appimageupdatetool : *appimageupdatetool
 appimg : *appimg
 appinstall : *appinstall
 apple-store-inventory-monitor : *apple-store-inventory-monitor
+appman-gui : *appman-gui
 aprsmap : *aprsmap
 aptly : *aptly
 apx-gcs : *apx-gcs
@@ -3147,12 +3148,14 @@ wine-staging-ge-proton : *wine-staging-ge-proton
 wine32-deploy : *wine
 winegui : *org.melroy.winegui
 wingsv-dex : *wingsv-dex
+winharbor : *winharbor
 winpodx : *winpodx
 wireframesketcher : *wireframesketcher
-wireshark : *wireshark
+wireshark : *org.wireshark.Wireshark
 wiretrace : *wiretrace
 wirewright : *wirewright
 wishdemo : *wishdemo
+wispterm : *wispterm
 witch-time : *witch-time
 wives : *wives
 wizardry-1-cht : *wizardry-1-cht
