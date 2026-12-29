@@ -2992,7 +2992,7 @@ unetbootin : *unetbootin
 unicorn-overlord : *unicorn-overlord
 unilaunch : *unilaunch
 unishellect : *unishellect
-unisic : *app.unisic.Unisic
+unisic : *unisic
 unity : *unity
 unreal-ng : *unreal-ng
 unveil : *unveil
