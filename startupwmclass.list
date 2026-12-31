@@ -509,6 +509,7 @@ coolercontrol : *coolercontrol
 coomer : *coomer
 copperline : *dev.copperline.Copperline
 copyq : *com.github.hluk.copyq
+cordial : *cordial
 coreferry : *app.corethic.CoreFerry
 corinzia : *io.github.githuhl.corinzia
 correlation : *correlation
