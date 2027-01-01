@@ -1642,7 +1642,7 @@ mister-companion : *mister-companion
 mitmora : *mitmora
 mk : *mk
 mk7recomp : *mk7recomp
-mk8-online : *mk8-online
+mk8-online : *io.github.mk8online.launcher
 mki3dgame : *io.github.mki1967.mki3dgame
 mkvtoolnix : *mkvtoolnix
 mkw-recomp : *mkw-recomp
