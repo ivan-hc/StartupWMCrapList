@@ -1127,6 +1127,7 @@ hd-fpv-video-tool : *hd-fpv-video-tool
 hdict : *hdict
 hdrmerge : *hdrmerge
 hdwallet-desktop : *HDWallet
+headcount : *headcount
 headsetcontrol : *headsetcontrol
 heat1d : *heat1d
 hebnix : *hebnix
@@ -1470,6 +1471,7 @@ lindvb : *io.github.thommy87.LinDVB
 linedancer : *linedancer
 linkora : *linkora
 linkquisition : *linkquisition
+linnex-desktop : *linnex-desktop
 linphone : *linphone
 linux-command-library : *linux-command-library
 linuxaircombat : *linuxaircombat
@@ -1551,10 +1553,12 @@ mangal : *mangal
 mangbandclient : *mangbandclient
 mangoverlay : *mangoverlay
 maniadrive : *maniadrive
+manim-blocks : *manim-blocks
 manta : *manta
 mantpro : *mantpro
 map-matching-2 : *map-matching-2
 map-to-glb : *map-to-glb
+mapiah : *mapiah
 mapic : *mapic
 mariokartsupercircuitrecomp : *mariokartsupercircuitrecomp
 mark-shot : *io.github.jswysnemc.MarkShot
