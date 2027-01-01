@@ -2591,6 +2591,7 @@ slam : *slam
 slamforge : *slamforge
 slic3r : *slic3r
 slingshot-animals-recomp : *slingshot-animals-recomp
+slmagents : *slmagents
 slobdict : *dev.muntashir.SlobDictGTK
 slogidex : *slogidex
 slpm : *slpm
@@ -2726,6 +2727,7 @@ strypt : *strypt
 student-activities-app : *student-activities-app
 studiobridge : *studiobridge
 studiocast : *studiocast
+studiodream : *studiodream
 studymd : *studymd
 stunt-car-remake : *stunt-car-remake
 stynps-playselect- : *stynps
