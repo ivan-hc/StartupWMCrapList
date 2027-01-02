@@ -134,6 +134,7 @@ appimageupdatetool : *appimageupdatetool
 appimg : *appimg
 appinstall : *appinstall
 apple-store-inventory-monitor : *apple-store-inventory-monitor
+appman-gui : *appman-gui
 aprsmap : *aprsmap
 aptly : *aptly
 apx-gcs : *apx-gcs
@@ -508,6 +509,7 @@ coolercontrol : *coolercontrol
 coomer : *coomer
 copperline : *dev.copperline.Copperline
 copyq : *com.github.hluk.copyq
+cordial : *cordial
 coreferry : *app.corethic.CoreFerry
 corinzia : *io.github.githuhl.corinzia
 correlation : *correlation
@@ -1125,6 +1127,7 @@ hd-fpv-video-tool : *hd-fpv-video-tool
 hdict : *hdict
 hdrmerge : *hdrmerge
 hdwallet-desktop : *HDWallet
+headcount : *headcount
 headsetcontrol : *headsetcontrol
 heat1d : *heat1d
 hebnix : *hebnix
@@ -1468,6 +1471,7 @@ lindvb : *io.github.thommy87.LinDVB
 linedancer : *linedancer
 linkora : *linkora
 linkquisition : *linkquisition
+linnex-desktop : *linnex-desktop
 linphone : *linphone
 linux-command-library : *linux-command-library
 linuxaircombat : *linuxaircombat
@@ -1549,10 +1553,12 @@ mangal : *mangal
 mangbandclient : *mangbandclient
 mangoverlay : *mangoverlay
 maniadrive : *maniadrive
+manim-blocks : *manim-blocks
 manta : *manta
 mantpro : *mantpro
 map-matching-2 : *map-matching-2
 map-to-glb : *map-to-glb
+mapiah : *mapiah
 mapic : *mapic
 mariokartsupercircuitrecomp : *mariokartsupercircuitrecomp
 mark-shot : *io.github.jswysnemc.MarkShot
@@ -1636,7 +1642,7 @@ mister-companion : *mister-companion
 mitmora : *mitmora
 mk : *mk
 mk7recomp : *mk7recomp
-mk8-online : *mk8-online
+mk8-online : *io.github.mk8online.launcher
 mki3dgame : *io.github.mki1967.mki3dgame
 mkvtoolnix : *mkvtoolnix
 mkw-recomp : *mkw-recomp
@@ -1702,6 +1708,7 @@ naiweaver : *naiweaver
 nak : *nak
 nami : *nami
 nanna-baby-monitor : *nanna-baby-monitor
+nano-node : *nano-node
 nanodesk : *nanodesk
 nanosaur : *nanosaur
 nanosaur2 : *nanosaur2
@@ -2456,6 +2463,7 @@ sano-sach-noi : *sano-sach-noi
 saphyr : *saphyr
 sarphat : *sarphat
 sas : *sas
+sass-migrator : *sass-migrator
 sat : *sat
 satellite : *satellite
 satisfactory : *satisfactory
@@ -2475,6 +2483,7 @@ scion : *scion
 sciqlop : *sciqlop
 scope : *scope
 scopy : *scopy
+scratch : *scratch
 scrcpy-buddy : *scrcpy-buddy
 scrcpygui : *scrcpygui
 screencloud : *net.screencloud.screencloudapp
@@ -2512,6 +2521,7 @@ serioussamtse-vk : *serioussamtse-vk
 serpentine3d : *serpentine3d
 servehub-2 : *servehub-2
 serverbox : *serverbox
+serylane : *serylane
 setcolors : *setcolors
 seuszjz : *seuszjz
 sfbrename-cli : *sfbrename
@@ -2581,6 +2591,7 @@ slam : *slam
 slamforge : *slamforge
 slic3r : *slic3r
 slingshot-animals-recomp : *slingshot-animals-recomp
+slmagents : *slmagents
 slobdict : *dev.muntashir.SlobDictGTK
 slogidex : *slogidex
 slpm : *slpm
@@ -2716,6 +2727,7 @@ strypt : *strypt
 student-activities-app : *student-activities-app
 studiobridge : *studiobridge
 studiocast : *studiocast
+studiodream : *studiodream
 studymd : *studymd
 stunt-car-remake : *stunt-car-remake
 stynps-playselect- : *stynps
@@ -2989,7 +3001,7 @@ unetbootin : *unetbootin
 unicorn-overlord : *unicorn-overlord
 unilaunch : *unilaunch
 unishellect : *unishellect
-unisic : *app.unisic.Unisic
+unisic : *unisic
 unity : *unity
 unreal-ng : *unreal-ng
 unveil : *unveil
@@ -3144,12 +3156,14 @@ wine-staging-ge-proton : *wine-staging-ge-proton
 wine32-deploy : *wine
 winegui : *org.melroy.winegui
 wingsv-dex : *wingsv-dex
+winharbor : *winharbor
 winpodx : *winpodx
 wireframesketcher : *wireframesketcher
-wireshark : *wireshark
+wireshark : *org.wireshark.Wireshark
 wiretrace : *wiretrace
 wirewright : *wirewright
 wishdemo : *wishdemo
+wispterm : *wispterm
 witch-time : *witch-time
 wives : *wives
 wizardry-1-cht : *wizardry-1-cht
